@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cvi-package"
-version = "0.1.0"
+version = "0.1.1"
 description = "Composite Vulnerability Index (CVI) scoring for exposure, sensitivity and adaptive capacity data."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -36,6 +36,10 @@ dependencies = [
 test = ["pytest>=7"]
 
 [project.urls]
+Homepage = "https://github.com/sushantsingh15/cvi-package"
+Repository = "https://github.com/sushantsingh15/cvi-package"
+Issues = "https://github.com/sushantsingh15/cvi-package/issues"
+Changelog = "https://github.com/sushantsingh15/cvi-package/blob/main/CHANGELOG.md"
 Paper = "https://doi.org/10.1007/s11069-014-1402-2"
 
 [tool.setuptools.packages.find]

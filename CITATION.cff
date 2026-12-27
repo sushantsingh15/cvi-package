@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "cvi-package: Composite Vulnerability Index (CVI) scoring in Python"
+message: "If you use this software, please cite both the software and the paper listed under references."
+type: software
+authors:
+  - family-names: Singh
+    given-names: Sushant K.
+repository-code: "https://github.com/sushantsingh15/cvi-package"
+url: "https://pypi.org/project/cvi-package/"
+license: MIT
+version: 0.1.1
+date-released: "2026-12-27"
+keywords:
+  - composite vulnerability index
+  - vulnerability
+  - risk assessment
+  - arsenic
+  - groundwater
+references:
+  - type: article
+    title: "Mapping composite vulnerability to groundwater arsenic contamination: an analytical framework and a case study in India"
+    authors:
+      - family-names: Singh
+        given-names: Sushant K.
+      - family-names: Vedwan
+        given-names: Neeraj
+    journal: "Natural Hazards"
+    volume: 75
+    issue: 2
+    start: 1883
+    end: 1908
+    year: 2015
+    doi: "10.1007/s11069-014-1402-2"

@@ -1,7 +1,10 @@
+from importlib.metadata import version
+
 import numpy as np
 import pandas as pd
 import pytest
 
+import composite_vulnerability
 from composite_vulnerability import (
     CompositeVulnerabilityIndex,
     CVIValidationError,
@@ -31,6 +34,10 @@ def score(values, label="Exposure", **options):
 
 def x(result):
     return result.scored_data["x"].tolist()
+
+
+def test_version_is_the_same_everywhere():
+    assert composite_vulnerability.__version__ == version("cvi-package")
 
 
 def test_equal_intervals_worked_by_hand():

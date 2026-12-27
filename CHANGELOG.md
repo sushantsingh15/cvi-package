@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+No change to the scores.
+
+- The code is now on GitHub: https://github.com/sushantsingh15/cvi-package
+- Added a citation file and a guide for contributors.
+- Tests now run on GitHub each time the code changes.
+
 ## 0.1.0
 
 First release.

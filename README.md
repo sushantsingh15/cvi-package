@@ -1,5 +1,8 @@
 # cvi-package
 
+[![tests](https://github.com/sushantsingh15/cvi-package/actions/workflows/tests.yml/badge.svg)](https://github.com/sushantsingh15/cvi-package/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/cvi-package)](https://pypi.org/project/cvi-package/)
+
 Composite Vulnerability Index (CVI) scoring in Python.
 
 The package turns a table of indicators into one vulnerability score and one class for each place, household or other unit. It follows the method in:
@@ -97,6 +100,10 @@ Option: `log_transform=True` takes `log(1 + x)` of the number indicators first. 
 - **Unclear input stops the run.** Text without `codes`, unknown labels and infinite values raise `CVIValidationError`.
 - **Match with the paper.** With the example data and 5 levels, 10 of 15 districts get the same final class as in the paper. The other 5 (Buxar, Darbhanga, Kishanganj, Purnia and Vaishali) differ by one class. The geology classes match for all 15. The example stores arsenic as scores from 1 to 3, while the paper describes five levels.
 
-## License
+## Help and contributions
 
-MIT. Please cite the paper above if you use this package in your work.
+Found a problem or have an idea? Please [open an issue](https://github.com/sushantsingh15/cvi-package/issues). To change the code, see the [guide for contributors](https://github.com/sushantsingh15/cvi-package/blob/main/CONTRIBUTING.md).
+
+## License and citation
+
+MIT. If you use this package in your work, please cite the paper above and the software. The details are in [CITATION.cff](https://github.com/sushantsingh15/cvi-package/blob/main/CITATION.cff).
