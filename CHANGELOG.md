@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added the Zenodo DOI to the README and the citation file.
+
 ## 0.1.1
 
 No change to the scores.

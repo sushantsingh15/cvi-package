@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/sushantsingh15/cvi-package/actions/workflows/tests.yml/badge.svg)](https://github.com/sushantsingh15/cvi-package/actions/workflows/tests.yml)
 [![PyPI](https://img.shields.io/pypi/v/cvi-package)](https://pypi.org/project/cvi-package/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678112.svg)](https://doi.org/10.5281/zenodo.25678112)
 
 Composite Vulnerability Index (CVI) scoring in Python.
 
@@ -106,4 +107,8 @@ Found a problem or have an idea? Please [open an issue](https://github.com/susha
 
 ## License and citation
 
-MIT. If you use this package in your work, please cite the paper above and the software. The details are in [CITATION.cff](https://github.com/sushantsingh15/cvi-package/blob/main/CITATION.cff).
+MIT. If you use this package in your work, please cite the paper above and the software:
+
+> Singh, S. K. (2026). cvi-package: Composite Vulnerability Index (CVI) scoring in Python. Zenodo. https://doi.org/10.5281/zenodo.25678112
+
+This DOI always points to the latest version. The same details are in [CITATION.cff](https://github.com/sushantsingh15/cvi-package/blob/main/CITATION.cff).

@@ -5,6 +5,11 @@ type: software
 authors:
   - family-names: Singh
     given-names: Sushant K.
+doi: "10.5281/zenodo.25678112"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25678112"
+    description: "DOI for all versions. It always points to the latest one."
 repository-code: "https://github.com/sushantsingh15/cvi-package"
 url: "https://pypi.org/project/cvi-package/"
 license: MIT
